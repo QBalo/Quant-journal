@@ -1,4 +1,6 @@
-# The Derivatives Journal · @DeniBalogun
+# Quant Journal · @DeniBalogun
+
+Python experiments in probability, statistics, portfolio risk, market microstructure and derivatives.
 
 Each episode has a numbered folder under episodes/ with a runnable Python example.
 
